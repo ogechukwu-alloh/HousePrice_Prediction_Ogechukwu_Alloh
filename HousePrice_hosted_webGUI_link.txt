@@ -1,0 +1,27 @@
+Name: Ogechukwu Alloh
+Matric Number: 23CG034037
+
+Project Title: House Price Prediction System
+
+Machine Learning Algorithm Used:
+Linear Regression
+
+Selected Features Used:
+- OverallQual
+- GrLivArea
+- TotalBsmtSF
+- GarageCars
+- YearBuilt
+- Neighborhood
+
+Model Persistence Method Used:
+Pickle (.pkl)
+
+Web Framework Used:
+Flask (Python)
+
+Live Hosted Application URL:
+PASTE_YOUR_DEPLOYED_LINK_HERE
+
+GitHub Repository Link:
+PASTE_YOUR_GITHUB_REPO_LINK_HERE
